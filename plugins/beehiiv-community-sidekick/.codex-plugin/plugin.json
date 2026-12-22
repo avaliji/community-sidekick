@@ -1,0 +1,15 @@
+{
+  "name": "beehiiv-community-sidekick",
+  "version": "0.11.1",
+  "description": "Explore what bringing your audience together could unlock. Design, launch and grow a community or network around your goals.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "beehiiv community sidekick",
+    "shortDescription": "Design a membership around work you already do.",
+    "category": "Productivity",
+    "defaultPrompt": [
+      "What could I build for my readers?",
+      "Help me rethink my existing community."
+    ]
+  }
+}

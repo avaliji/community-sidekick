@@ -1,0 +1,13 @@
+{
+  "name": "community-sidekick",
+  "owner": {
+    "name": "Alifya Valiji"
+  },
+  "plugins": [
+    {
+      "name": "beehiiv-community-sidekick",
+      "source": "plugins/beehiiv-community-sidekick",
+      "description": "Explore what bringing your audience together could unlock. Design, launch and grow a community or network around your goals."
+    }
+  ]
+}

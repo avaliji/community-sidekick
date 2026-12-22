@@ -1,0 +1,4 @@
+interface:
+  display_name: "beehiiv community sidekick"
+  short_description: "Design a community around a publisher’s goals"
+  default_prompt: "Start $community-sidekick."
